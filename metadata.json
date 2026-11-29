@@ -1,0 +1,6 @@
+{
+  "name": "ABRESAN Factory Management Backend",
+  "description": "زیرساخت مرکزی Backend سامانه مدیریت کارخانه گروه آبرسان (ASP.NET Core .NET 10 LTS, PostgreSQL, EF Core, Modular Monolith)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

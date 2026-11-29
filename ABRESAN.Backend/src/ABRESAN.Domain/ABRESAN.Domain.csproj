@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>ABRESAN.Domain</RootNamespace>
+    <AssemblyName>ABRESAN.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>
